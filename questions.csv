@@ -1,0 +1,5 @@
+MCQ,Q1,What is JVM?,5,2,Java|JVM|OS|JRE,JVM
+SA,Q2,Explain the OOPS concepts?,10,0,inheritance|polymorphism|encapsulation,
+MCQ,Q3,Which keyword is used for inheritance in Java?,5,1,extends|implements|inherit|super,extends
+MCQ,Q4,Which component executes Java bytecode?,5,1,JRE|JDK|JVM|Compiler,JVM
+SA,Q5,What are features of Java?,8,0,platform-independent|oop|robust,
